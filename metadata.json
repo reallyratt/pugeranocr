@@ -1,0 +1,6 @@
+{
+  "name": "Google Drive OCR Hymn Processor",
+  "description": "Batch process, OCR, and format Javanese Catholic hymn books (Kidung Adi) from Google Drive photos into formatted .docx files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
